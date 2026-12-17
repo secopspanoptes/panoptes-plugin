@@ -27,7 +27,7 @@
         "shortDescription": "Find and fix security findings",
         "longDescription": "Panoptes is a security testing platform for software teams. Connect it and your agent can read the security findings in your Panoptes workspace (code, dependencies, containers, cloud and pentests) with the evidence for each one, triage them, open a pull request that fixes a finding, start a scan and request a pentest of an asset you have verified you own. Access follows your role in the workspace, and Panoptes only reaches the workspace of the account you sign in with.",
         "developerName": "Panoptes Security LLC",
-        "category": "Developer tools",
+        "category": "Developer Tools",
         "capabilities": [
           "Read security findings",
           "Triage findings",
@@ -51,7 +51,7 @@
         "logo": "./assets/logo.png",
         "logoDark": "./assets/logo.png"
       },
-      "onboardingSkill": "./skills/panoptes-security/SKILL.md",
+      "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
         "test_cases": {
           "positive": [
