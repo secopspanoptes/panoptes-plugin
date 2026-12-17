@@ -4,8 +4,6 @@ Find, triage and fix security findings, run scans and request pentests from your
 
 Panoptes is a security testing platform for software teams. This plugin connects your agent to the hosted Panoptes MCP server, so it can read the findings in your workspace with the evidence for each one, triage them, open a pull request that fixes a finding, start a scan and request a pentest of an asset you have verified you own.
 
-![Panoptes](assets/logo.png)
-
 ## What your agent can do
 
 - Read findings from code, dependencies, containers, cloud and pentests.

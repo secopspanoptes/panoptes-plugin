@@ -19,5 +19,6 @@
     "devsecops",
     "mcp"
   ],
-  "displayName": "Panoptes"
+  "displayName": "Panoptes",
+  "privacyPolicyUrl": "https://pnpts.com/privacy/"
 }
