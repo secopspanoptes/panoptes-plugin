@@ -1,0 +1,24 @@
+{
+  "name": "panoptes",
+  "version": "1.0.0",
+  "description": "Find, triage and fix security findings, run scans and request pentests from your coding agent.",
+  "author": {
+    "name": "Panoptes Security LLC",
+    "email": "contact@pnpts.com"
+  },
+  "homepage": "https://pnpts.com/mcp/",
+  "repository": "https://github.com/secopspanoptes/panoptes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "pentest",
+    "vulnerability-scanning",
+    "sast",
+    "sca",
+    "devsecops",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
