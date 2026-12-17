@@ -20,5 +20,8 @@
     "mcp"
   ],
   "displayName": "Panoptes",
-  "privacyPolicyUrl": "https://pnpts.com/privacy/"
+  "privacyPolicyUrl": "https://pnpts.com/privacy/",
+  "termsOfServiceUrl": "https://pnpts.com/terms/",
+  "supportUrl": "mailto:contact@pnpts.com",
+  "documentationUrl": "https://pnpts.com/mcp/"
 }
