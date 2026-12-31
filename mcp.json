@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "panoptes": {
+      "type": "http",
+      "url": "https://mcp.pnpts.com/mcp"
+    }
+  }
+}
