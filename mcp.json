@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "panoptes": {
+      "type": "streamable-http",
+      "url": "https://mcp.pnpts.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://kosnzuyitipojgsvpdla.supabase.co/auth/v1/oauth/authorize",
+            "tokenUrl": "https://kosnzuyitipojgsvpdla.supabase.co/auth/v1/oauth/token",
+            "registrationUrl": "https://kosnzuyitipojgsvpdla.supabase.co/auth/v1/oauth/clients/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
