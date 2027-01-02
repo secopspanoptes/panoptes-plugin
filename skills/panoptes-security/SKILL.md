@@ -9,7 +9,8 @@ Panoptes holds the security findings for the user's workspace: code, dependencie
 
 ## Reading
 
-- Start with `search_findings` for any question about findings. Filter by `severity`, `type`, `status`, `repo` or free text `query` before summarising, and say how many results matched.
+- Start with `security_status` for a general question, such as "are we secure?" or "what should I do next?". It says what was found, what was not checked and why. Pass on what was not checked, and never call the workspace secure because a list is empty.
+- Use `search_findings` for questions about single findings. Filter by `severity`, `type`, `status`, `repo` or free text `query` before summarising, and say how many results matched.
 - `list_targets` lists the workspace's assets. `list_scans` and `get_scan` show scan history.
 - `list_engagements`, `list_findings`, `get_finding` and `get_report` cover pentests and their evidence.
 - `usage_status` shows the plan and what is left this period. `list_workspaces` shows which workspace the connection acts in.
